@@ -1,7 +1,7 @@
 import { href } from '../lib/router';
 import { usePortfolio } from '../lib/content';
 import { useDocumentTitle, useReveal } from '../lib/hooks';
-import { HeroCore } from '../components/HeroCore';
+import { WordSphere } from '../components/WordSphere';
 import { Icon } from '../components/Icon';
 import { ExhibitArt } from '../components/ExhibitArt';
 import { StatusChip } from '../components/Chrome';
@@ -22,9 +22,9 @@ export default function Home() {
     <div ref={ref} className="home">
       <section className="hero">
         <div className="hero__canvas-wrap">
-          <HeroCore className="hero__canvas" />
+          <WordSphere className="hero__canvas" />
           <span className="hero__coord hero__coord--tl mono">X 0.00 · Y 0.00</span>
-          <span className="hero__coord hero__coord--br mono">ETF / 2026 / CORE</span>
+          <span className="hero__coord hero__coord--br mono">ENGLISH · ENGINEERING · 2026</span>
         </div>
         <div className="container hero__content">
           {data && (

@@ -55,11 +55,9 @@ export function Intro({ onDone }: { onDone: () => void }) {
         </g>
         <g transform="translate(720 450) scale(0.42)">
         <g className="intro__chip">
-          <rect x="-160" y="-160" width="320" height="320" fill="#0B1628" stroke="#00C8EF" strokeWidth="2" />
-          <g className="intro__letter" stroke="#F5F8FC" strokeWidth="14" strokeLinecap="square" fill="none">
-            <path d="M-56 -60 H56 M-56 -60 V60 H56 M-56 0 H30" pathLength={1} />
-          </g>
-          <circle className="intro__node" cx="56" cy="0" r="12" fill="#FFB547" />
+          <path d="M-170 -130 H170 V100 H-40 L-110 170 V100 H-170 Z" fill="#0B1628" stroke="#00C8EF" strokeWidth="4" strokeLinejoin="round" />
+          <text className="intro__letter" x="0" y="40" textAnchor="middle" fill="#F5F8FC" fontSize="150" fontWeight="700" fontFamily="Inter Display, Inter, sans-serif">EN</text>
+          <circle className="intro__node" cx="150" cy="-110" r="14" fill="#FFB547" />
         </g>
         </g>
       </svg>
@@ -81,10 +79,11 @@ export function shouldShowIntro(): boolean {
   const params = new URLSearchParams(window.location.search);
   if (params.has('intro')) return true;
   if (params.has('nointro')) return false;
-  if (window.location.hash && window.location.hash !== '#/' && window.location.hash !== '#') return false; // deep links go straight to content
-  return !load<boolean>('introSeen', false);
+  if (/^#\/(survey|expo|admin)/.test(window.location.hash)) return false; // kiosk, phone survey and admin open directly
+  // Shown once per browser session: every new visit opens with the intro, in-app navigation does not repeat it
+  try { return sessionStorage.getItem('etf2026:introSeen') !== '1'; } catch { return !load<boolean>('introSeen', false); }
 }
 
 export function markIntroSeen() {
-  save('introSeen', true);
+  try { sessionStorage.setItem('etf2026:introSeen', '1'); } catch { save('introSeen', true); }
 }
