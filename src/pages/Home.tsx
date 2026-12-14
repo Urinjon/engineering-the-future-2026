@@ -27,17 +27,30 @@ export default function Home() {
           <span className="hero__coord hero__coord--br mono">ETF / 2026 / CORE</span>
         </div>
         <div className="container hero__content">
-          <span className="eyebrow">Interactive English Language &amp; Engineering Portfolio</span>
-          <h1 className="hero__title">
+          {data && (
+            <div className="cred anim" style={{ ['--d' as string]: '0ms' }}>
+              <div className="cred__row cred__row--name"><span className="label">Student</span><strong>{data.student.fullName}</strong></div>
+              <div className="cred__grid">
+                <div><span className="label">University</span><span>{data.student.university}</span></div>
+                <div><span className="label">Faculty</span><span>{data.student.faculty}</span></div>
+                <div><span className="label">Field of study</span><span>{data.student.field}</span></div>
+                <div><span className="label">Subject</span><span className="cyan">{data.student.subject}</span></div>
+                <div><span className="label">Group · Course</span><span>{data.student.group} · {data.student.course}</span></div>
+                <div><span className="label">Academic year</span><span>{data.student.academicYear}</span></div>
+              </div>
+            </div>
+          )}
+          <span className="eyebrow anim" style={{ ['--d' as string]: '120ms' }}>Interactive English Language &amp; Engineering Portfolio</span>
+          <h1 className="hero__title anim" style={{ ['--d' as string]: '220ms' }}>
             Engineering<br />the Future
           </h1>
-          <p className="hero__lead">{data?.project.tagline ?? 'A journey through inventions, innovation and the technologies shaping tomorrow.'}</p>
-          <div className="hero__actions">
+          <p className="hero__lead anim" style={{ ['--d' as string]: '360ms' }}>{data?.project.tagline ?? 'A journey through inventions, innovation and the technologies shaping tomorrow.'}</p>
+          <div className="hero__actions anim" style={{ ['--d' as string]: '460ms' }}>
             <a href={href('/projects')} className="btn btn--primary">Explore the Projects <Icon name="arrow-right" className="arrow" /></a>
             <a href={href('/exhibition')} className="btn">Enter the Exhibition</a>
             <a href={href('/about')} className="btn btn--ghost">View Student Portfolio</a>
           </div>
-          <dl className="hero__stats">
+          <dl className="hero__stats anim" style={{ ['--d' as string]: '560ms' }}>
             <div><dt className="display-num">{stats.projects}</dt><dd>Academic Projects</dd></div>
             <div><dt className="display-num">{stats.hours}</dt><dd>Learning Hours</dd></div>
             <div><dt className="display-num amber">1</dt><dd>Engineering Journey</dd></div>

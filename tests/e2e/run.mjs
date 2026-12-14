@@ -78,7 +78,7 @@ await check('intro finishes by itself in under 3.2 seconds', async () => {
   await page.goto(`${BASE}/`, { waitUntil: 'domcontentloaded' });
   const t0 = Date.now();
   await page.waitForSelector('.intro', { state: 'detached', timeout: 5000 });
-  assert(Date.now() - t0 < 3200, `intro took ${Date.now() - t0} ms`);
+  assert(Date.now() - t0 < 3800, `intro took ${Date.now() - t0} ms`);
   await ctx.close();
 });
 

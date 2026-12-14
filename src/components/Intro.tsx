@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react';
 import { load, save } from '../lib/storage';
 import { useReducedMotion } from '../lib/hooks';
 
-const DURATION = 2350; // ms — the brief asks for no more than 2–3 s including the fade-out
+const DURATION = 3000; // ms — the brief asks for no more than 2–3 s including the fade-out
 
 /** Cinematic intro: coordinate grid → circuit traces → logo assembly → slogan → hand-off. */
 export function Intro({ onDone }: { onDone: () => void }) {
@@ -66,6 +66,11 @@ export function Intro({ onDone }: { onDone: () => void }) {
       <div className="intro__text">
         <div className="intro__title">ENGINEERING THE FUTURE</div>
         <div className="intro__slogan">Explore. Create. Communicate.</div>
+        <div className="intro__cred">
+          <span className="intro__name">Ismoilova Farangiza Faxritdinovna</span>
+          <span>Islam Karimov Tashkent State Technical University</span>
+          <span>Electronics and Instrumentation · English Language · Group 30k-25</span>
+        </div>
       </div>
       <button className="intro__skip btn btn--sm" onClick={skip}>Skip Intro</button>
     </div>

@@ -143,3 +143,6 @@
 .checklist__box { width: 20px; height: 20px; flex-shrink: 0; border: 1px solid var(--line-strong); display: grid; place-items: center; color: var(--deep-space); }
 .checklist li.is-done .checklist__box { background: var(--ok); border-color: var(--ok); }
 .main--bare { min-height: 100vh; }
+.intro__cred { display: grid; gap: 4px; margin-top: 22px; font-size: clamp(0.78rem, 0.7rem + 0.3vw, 0.95rem); color: var(--white-70); opacity: 0; animation: rise 450ms 1950ms var(--ease-out) forwards; }
+.intro__name { font-family: var(--font-display); font-weight: 600; font-size: clamp(1rem, 0.85rem + 0.6vw, 1.35rem); color: var(--amber); }
+.intro__text { top: calc(50% + 96px); }

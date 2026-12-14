@@ -220,3 +220,33 @@
   .expo__keys { display: none; }
 }
 @media (pointer: coarse) { .expo__keys { display: none; } }
+
+/* ---------- Student credentials (top of home) ---------- */
+.cred { margin-bottom: 36px; padding: 18px 20px; border: 1px solid var(--cyan-40); background: linear-gradient(135deg, rgba(0,200,239,0.10), rgba(11,22,40,0.85) 60%); backdrop-filter: blur(6px); max-width: 720px; position: relative; }
+.cred::before { content: ''; position: absolute; left: -1px; top: -1px; bottom: -1px; width: 3px; background: linear-gradient(var(--cyan), var(--amber)); }
+.cred__row--name { display: flex; flex-wrap: wrap; gap: 6px 14px; align-items: baseline; padding-bottom: 12px; border-bottom: 1px solid var(--line); margin-bottom: 12px; }
+.cred__row--name strong { font-family: var(--font-display); font-size: clamp(1.2rem, 1rem + 1vw, 1.7rem); letter-spacing: -0.01em; }
+.cred__grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px 20px; font-size: var(--fs-small); }
+.cred__grid > div { display: grid; gap: 3px; }
+.cred__grid .label { font-size: 10px; }
+@media (max-width: 700px) { .cred__grid { grid-template-columns: 1fr 1fr; } }
+.hero { align-items: flex-start; }
+.hero__title { margin-top: 18px; }
+
+/* ---------- Motion ---------- */
+.anim { opacity: 0; animation: heroIn 900ms var(--ease-out) forwards; animation-delay: var(--d, 0ms); }
+@keyframes heroIn { from { opacity: 0; transform: translateY(28px); filter: blur(6px); } to { opacity: 1; transform: none; filter: none; } }
+.hero__canvas { animation: coreIn 1400ms var(--ease-out) both; }
+@keyframes coreIn { from { opacity: 0; transform: scale(0.85) rotate(-4deg); } to { opacity: 1; transform: none; } }
+.hero__title { background: linear-gradient(100deg, var(--white) 0%, var(--white) 45%, var(--cyan) 50%, var(--white) 55%, var(--white) 100%); background-size: 250% 100%; -webkit-background-clip: text; background-clip: text; color: transparent; animation: heroIn 900ms var(--ease-out) forwards, sheen 6s 1.4s ease-in-out infinite; }
+@keyframes sheen { 0% { background-position: 100% 0; } 40%, 100% { background-position: 0 0; } }
+.btn--primary { box-shadow: 0 0 0 0 rgba(0,200,239,0.5); animation: pulse 2.6s 2s infinite; }
+@keyframes pulse { 0% { box-shadow: 0 0 0 0 rgba(0,200,239,0.45); } 70% { box-shadow: 0 0 0 14px rgba(0,200,239,0); } 100% { box-shadow: 0 0 0 0 rgba(0,200,239,0); } }
+.route__art, .project-row__art, .lab-tile, .m09-stop__art, .floor-preview__art { transition: transform 400ms var(--ease-out), border-color 200ms, box-shadow 400ms; }
+.route__link:hover .route__art, .lab-tile:hover { transform: translateY(-6px); box-shadow: 0 18px 40px rgba(0,200,239,0.15); }
+.module-hero__title { animation: heroIn 800ms var(--ease-out) both; }
+.module-hero__subtitle { animation: heroIn 800ms 120ms var(--ease-out) both; }
+.module-hero__art { animation: coreIn 1100ms 150ms var(--ease-out) both; }
+.reveal { transform: translateY(36px) scale(0.98); }
+@media (prefers-reduced-motion: reduce) { .anim, .hero__title, .hero__canvas, .module-hero__title, .module-hero__subtitle, .module-hero__art, .btn--primary { animation: none !important; opacity: 1; color: var(--white); background: none; } }
+.hero__coord--tl { display: none; }
