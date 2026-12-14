@@ -1,0 +1,64 @@
+TAP version 13
+# Subtest: all content files are valid
+ok 1 - all content files are valid
+  ---
+  duration_ms: 2.73517
+  type: 'test'
+  ...
+# Subtest: no download is marked available without a real file or generator
+ok 2 - no download is marked available without a real file or generator
+  ---
+  duration_ms: 0.448871
+  type: 'test'
+  ...
+# Subtest: every Kipling milestone answers all six questions
+ok 3 - every Kipling milestone answers all six questions
+  ---
+  duration_ms: 0.254146
+  type: 'test'
+  ...
+# Subtest: QR encoder: size grows with version and finder patterns are present
+ok 4 - QR encoder: size grows with version and finder patterns are present
+  ---
+  duration_ms: 6.808029
+  type: 'test'
+  ...
+# Subtest: game: answers are checked per task type
+ok 5 - game: answers are checked per task type
+  ---
+  duration_ms: 0.370366
+  type: 'test'
+  ...
+# Subtest: game: scoring, round building and city health
+ok 6 - game: scoring, round building and city health
+  ---
+  duration_ms: 0.520013
+  type: 'test'
+  ...
+# Subtest: game: invalid banks are rejected with a readable message
+ok 7 - game: invalid banks are rejected with a readable message
+  ---
+  duration_ms: 1.159343
+  type: 'test'
+  ...
+# Subtest: survey: aggregation, cross-tabs and required fields
+ok 8 - survey: aggregation, cross-tabs and required fields
+  ---
+  duration_ms: 1.818107
+  type: 'test'
+  ...
+# Subtest: CSV export escapes quotes, commas and line breaks
+ok 9 - CSV export escapes quotes, commas and line breaks
+  ---
+  duration_ms: 0.343773
+  type: 'test'
+  ...
+1..9
+# tests 9
+# suites 0
+# pass 9
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 150.175775

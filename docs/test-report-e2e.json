@@ -1,0 +1,130 @@
+{
+  "base": "http://localhost:8080",
+  "date": "2026-12-14T13:16:41.905Z",
+  "passed": 22,
+  "failed": 2,
+  "results": [
+    {
+      "name": "all 17 routes render without console errors or horizontal overflow at 1920×1080",
+      "ok": true,
+      "ms": 8835
+    },
+    {
+      "name": "all 17 routes render without console errors or horizontal overflow at 1366×768",
+      "ok": true,
+      "ms": 8612
+    },
+    {
+      "name": "all 17 routes render without console errors or horizontal overflow at 2560×1440",
+      "ok": true,
+      "ms": 8085
+    },
+    {
+      "name": "all 17 routes render without console errors or horizontal overflow at 390×844",
+      "ok": true,
+      "ms": 8265
+    },
+    {
+      "name": "all 17 routes render without console errors or horizontal overflow at 768×1024",
+      "ok": true,
+      "ms": 8119
+    },
+    {
+      "name": "cinematic intro plays on first visit, can be skipped, and does not repeat",
+      "ok": true,
+      "ms": 4084
+    },
+    {
+      "name": "intro finishes by itself in under 3.2 seconds",
+      "ok": true,
+      "ms": 3165
+    },
+    {
+      "name": "every module has working Previous / Next / Back to Exhibition",
+      "ok": true,
+      "ms": 9322
+    },
+    {
+      "name": "projects menu lists all eight modules and opens one",
+      "ok": true,
+      "ms": 2429
+    },
+    {
+      "name": "museum: exhibit panels, views and presentation mode",
+      "ok": true,
+      "ms": 1509
+    },
+    {
+      "name": "survey: a full anonymous response is stored by the server (as test while in draft)",
+      "ok": true,
+      "ms": 4855
+    },
+    {
+      "name": "survey: server rejects invalid answers",
+      "ok": true,
+      "ms": 14
+    },
+    {
+      "name": "survey dashboard: no fake statistics; demonstration data is clearly labelled",
+      "ok": true,
+      "ms": 2443
+    },
+    {
+      "name": "game: a full single-player mission can be won and results exported",
+      "ok": false,
+      "ms": 34766,
+      "error": "page.waitForSelector: Timeout 30000ms exceeded."
+    },
+    {
+      "name": "game: team mode alternates turns and teacher mode validates edits",
+      "ok": true,
+      "ms": 2432
+    },
+    {
+      "name": "campus districts open their briefings; presenter console works",
+      "ok": true,
+      "ms": 1241
+    },
+    {
+      "name": "RescueBot: rotate, explode, hotspots and leaflet",
+      "ok": true,
+      "ms": 2153
+    },
+    {
+      "name": "timeline: zoom, era navigation and six Kipling answers",
+      "ok": false,
+      "ms": 31638,
+      "error": "page.click: Timeout 30000ms exceeded."
+    },
+    {
+      "name": "fishbone: categories expand into cause → solution pairs; SVG export",
+      "ok": true,
+      "ms": 1294
+    },
+    {
+      "name": "keyboard, play/pause and module selection",
+      "ok": true,
+      "ms": 1135
+    },
+    {
+      "name": "print layouts render the A4 leaflet, A3 fishbone and A2 timeline as PDFs",
+      "ok": true,
+      "ms": 2291
+    },
+    {
+      "name": "Brand Identity Guide downloads; unavailable files are not offered",
+      "ok": true,
+      "ms": 1042
+    },
+    {
+      "name": "after the first visit the platform works offline (exhibits, game, timeline)",
+      "ok": true,
+      "ms": 8813
+    },
+    {
+      "name": "admin: wrong password refused, right password allows editing",
+      "ok": true,
+      "ms": 1401
+    }
+  ]
+}

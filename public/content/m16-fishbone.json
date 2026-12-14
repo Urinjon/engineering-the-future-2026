@@ -1,0 +1,41 @@
+{
+  "status": "draft",
+  "problem": "Inefficient, unsafe and poorly monitored traditional homes",
+  "innovation": "Smart home technology",
+  "note": "Original cause-and-effect analysis prepared for this portfolio. Causes are on the bones; matching innovations are shown separately so causes and solutions are never mixed.",
+  "categories": [
+    { "id": "energy", "name": "Energy", "side": "top", "causes": [
+      { "cause": "Lights and heating stay on in empty rooms", "detail": "Systems are switched manually, so energy is used when nobody needs it.", "solution": "Occupancy sensors and smart thermostats", "solutionDetail": "Lights and heating follow presence and schedules automatically." },
+      { "cause": "No information about consumption", "detail": "Residents see only a monthly bill and cannot tell which device uses most energy.", "solution": "Smart meters and energy dashboards", "solutionDetail": "Real-time consumption per room and device, with alerts for unusual use." },
+      { "cause": "Appliances run at peak tariff times", "detail": "Washing machines and water heaters run whenever they are switched on.", "solution": "Scheduled and tariff-aware appliances", "solutionDetail": "Heavy loads start automatically when electricity is cheaper." }
+    ]},
+    { "id": "safety", "name": "Safety", "side": "top", "causes": [
+      { "cause": "Fire and gas leaks are noticed too late", "detail": "Simple alarms only work if someone hears them.", "solution": "Connected smoke, CO and gas detectors", "solutionDetail": "Alerts go to phones and can close the gas valve automatically." },
+      { "cause": "Doors and windows are left unlocked", "detail": "There is no way to check or lock them remotely.", "solution": "Smart locks and contact sensors", "solutionDetail": "Status visible from a phone; doors lock on schedule." },
+      { "cause": "Water leaks damage the home", "detail": "A burst pipe can run for hours before it is found.", "solution": "Leak sensors with automatic shut-off valve", "solutionDetail": "Water is stopped within seconds of a leak." }
+    ]},
+    { "id": "human", "name": "Human Factors", "side": "top", "causes": [
+      { "cause": "People forget routine tasks", "detail": "Turning off devices, taking medicine or closing windows depends on memory.", "solution": "Automations and reminders", "solutionDetail": "Routines run by themselves and remind residents when action is needed." },
+      { "cause": "Older or disabled residents need help", "detail": "Switches and controls are hard to reach or use.", "solution": "Voice control and accessible interfaces", "solutionDetail": "Lights, doors and appliances respond to voice or a simple tablet." }
+    ]},
+    { "id": "monitoring", "name": "Monitoring", "side": "bottom", "causes": [
+      { "cause": "No view of the home when away", "detail": "Owners cannot check the house during holidays or work.", "solution": "Remote monitoring app", "solutionDetail": "Cameras, sensors and device status available anywhere." },
+      { "cause": "Faults are found only after a breakdown", "detail": "Boilers and appliances fail without warning.", "solution": "Predictive maintenance alerts", "solutionDetail": "Sensors detect unusual vibration, temperature or consumption early." }
+    ]},
+    { "id": "automation", "name": "Automation", "side": "bottom", "causes": [
+      { "cause": "Every device is controlled separately", "detail": "Many remotes and switches, no coordination between systems.", "solution": "Central home hub with open standards", "solutionDetail": "One system coordinates lighting, climate, security and appliances." },
+      { "cause": "Systems do not react to conditions", "detail": "Blinds, ventilation and heating ignore weather and time of day.", "solution": "Rule-based scenes", "solutionDetail": "For example: when it is sunny and hot, close the blinds and reduce cooling." }
+    ]},
+    { "id": "environment", "name": "Environment", "side": "bottom", "causes": [
+      { "cause": "Poor indoor air quality", "detail": "CO₂ and humidity rise when rooms are closed.", "solution": "Air-quality sensors with smart ventilation", "solutionDetail": "Ventilation starts automatically when CO₂ or humidity is too high." },
+      { "cause": "Heat is lost through windows and walls", "detail": "Heating works harder in winter and cooling in summer.", "solution": "Smart blinds and zone climate control", "solutionDetail": "Blinds and heating zones adapt to sun, season and occupancy." }
+    ]}
+  ],
+  "comparison": [
+    { "aspect": "Energy use", "traditional": "Manual, often wasted", "smart": "Automatic, measured, optimised" },
+    { "aspect": "Safety", "traditional": "Local alarms, late reaction", "smart": "Instant alerts and automatic shut-off" },
+    { "aspect": "Monitoring", "traditional": "Only when someone is at home", "smart": "Remote, real-time, predictive" },
+    { "aspect": "Comfort", "traditional": "Adjusted by hand", "smart": "Adapts to people and weather" },
+    { "aspect": "Accessibility", "traditional": "Physical switches only", "smart": "Voice, app and automation" }
+  ]
+}

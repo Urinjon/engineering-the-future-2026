@@ -1,0 +1,136 @@
+{
+  "status": "draft",
+  "note": "Draft exhibit texts written from the cited sources. To be aligned with the original Module 9 presentation when it is provided.",
+  "inventions": [
+    {
+      "id": "wheel", "year": -3500, "date": "c. 3500 BCE", "title": "The Wheel", "where": "Mesopotamia", "who": "Early Mesopotamian craftspeople", "era": "Ancient",
+      "history": "The wheel first appeared in Mesopotamia around 3500 BCE as the potter's wheel, a tool for making ceramics. Only later was it used for transport; by about 3200 BCE wheeled chariots were being built.",
+      "principle": "A wheel turning on an axle replaces sliding friction with rolling. A heavy load that would be dragged along the ground can be moved with a small fraction of the effort.",
+      "impact": "Wheels made trade, farming and travel over land far more efficient, and the same rotating principle later drove mills, gears and engines.",
+      "before": "Goods were carried by people and animals or dragged on sledges.",
+      "after": "Carts moved heavy loads over long distances; rotation became a basic element of machines.",
+      "connections": ["steam", "printing"],
+      "refs": ["wh-mesopotamia"]
+    },
+    {
+      "id": "printing", "year": 1450, "date": "c. 1450", "title": "The Printing Press", "where": "Mainz, Germany", "who": "Johannes Gutenberg", "era": "Early modern",
+      "history": "Gutenberg, a goldsmith from Mainz, developed a printing press with movable metal type around 1448–1450. Movable type had existed earlier in East Asia, but his system made fast, repeatable printing practical in Europe.",
+      "principle": "Individual metal letters are cast, arranged into a page, inked and pressed onto paper. The same type can be reused for any page, so many identical copies can be made quickly.",
+      "impact": "Books became cheaper and far more common, which spread literacy, science and new ideas across Europe.",
+      "before": "Every book was copied by hand, which took months and made books rare.",
+      "after": "Hundreds of identical copies could be produced; knowledge could be shared widely and accurately.",
+      "connections": ["web"],
+      "refs": ["mit-gutenberg"]
+    },
+    {
+      "id": "steam", "year": 1769, "date": "1769", "title": "Watt's Steam Engine", "where": "Glasgow, Scotland", "who": "James Watt", "era": "Industrial",
+      "history": "Steam engines already pumped water from mines, but they wasted most of their fuel. On 5 January 1769 James Watt received a patent for a separate condenser, the improvement that made the steam engine efficient.",
+      "principle": "Steam pushes a piston inside a cylinder. Watt condensed the used steam in a separate, always-cold chamber, so the main cylinder could stay hot and no heat was wasted re-warming it.",
+      "impact": "According to the Science Museum, engines with Watt's condenser burned about two thirds less coal, so steam power spread from mines to factories, mills and workshops.",
+      "before": "Work depended on muscle, water wheels and wind.",
+      "after": "Factories could be built anywhere fuel could reach; the Industrial Revolution accelerated.",
+      "connections": ["bulb"],
+      "refs": ["sm-watt"]
+    },
+    {
+      "id": "telegraph", "year": 1844, "date": "24 May 1844", "title": "The Electric Telegraph", "where": "Washington, D.C. – Baltimore, USA", "who": "Samuel F. B. Morse", "era": "Electrical",
+      "history": "On 24 May 1844 Samuel Morse sent the message “What hath God wrought?” over an experimental line from Washington, D.C., to Baltimore.",
+      "principle": "An electric current is switched on and off along a wire. Short and long pulses — Morse code — represent letters, which an operator at the other end decodes.",
+      "impact": "For the first time, a message could travel faster than a person, a horse or a ship.",
+      "before": "News travelled only as fast as transport.",
+      "after": "Messages crossed a country within minutes, changing business, journalism and government.",
+      "connections": ["telephone", "internet"],
+      "refs": ["loc-morse"]
+    },
+    {
+      "id": "telephone", "year": 1876, "date": "7 March 1876", "title": "The Telephone", "where": "Boston, USA", "who": "Alexander Graham Bell", "era": "Electrical",
+      "history": "Alexander Graham Bell received a U.S. patent for the telephone on 7 March 1876. His notebook entry of 10 March 1876 records the first successful speech transmission to his assistant, Thomas Watson.",
+      "principle": "Sound waves make a thin diaphragm vibrate. The vibration changes an electric current, the current travels along a wire, and at the other end it moves another diaphragm that recreates the sound.",
+      "impact": "Spoken conversation became possible over distance, the basis of every voice network that followed.",
+      "before": "Long-distance messages had to be written or coded.",
+      "after": "People could talk in real time across cities and later across continents.",
+      "connections": ["transistor"],
+      "refs": ["loc-bell"]
+    },
+    {
+      "id": "bulb", "year": 1879, "date": "1879", "title": "The Practical Light Bulb", "where": "Menlo Park, New Jersey, USA", "who": "Thomas Edison and his team", "era": "Electrical",
+      "history": "Edison did not make the first light bulb, but in 1879 his team made the first practical incandescent bulb, which burned for at least 13 hours. They then invented the whole system to deliver electricity: dynamos, wires, fuses and switches.",
+      "principle": "Electric current heats a thin carbon filament inside a glass bulb with the air removed. The filament glows white-hot without burning because there is no oxygen.",
+      "impact": "Electric light, and the power network built to supply it, brought electricity into homes and cities.",
+      "before": "Light came from candles, oil and gas lamps.",
+      "after": "Safe light at the turn of a switch, and a growing electrical grid ready for new devices.",
+      "connections": ["transistor"],
+      "refs": ["nps-edison", "nps-edison-timeline"]
+    },
+    {
+      "id": "transistor", "year": 1947, "date": "1947", "title": "The Transistor", "where": "Bell Telephone Laboratories, USA", "who": "John Bardeen, Walter Brattain and William Shockley", "era": "Electronic",
+      "history": "In 1947 John Bardeen and Walter Brattain produced a semiconductor amplifier, which William Shockley developed further. The component was named the transistor, and the three received the 1956 Nobel Prize in Physics.",
+      "principle": "A semiconductor lets a small current at one terminal control a much larger current through the device. It can amplify a signal or switch it on and off — the 1 and 0 of digital electronics.",
+      "impact": "Transistors replaced large, fragile electron tubes, making electronics small, reliable and energy-efficient.",
+      "before": "Amplifiers used vacuum tubes: hot, bulky and short-lived.",
+      "after": "Portable radios, then computers, became possible.",
+      "connections": ["ic"],
+      "refs": ["nobel-1956"]
+    },
+    {
+      "id": "ic", "year": 1959, "date": "1958–1959", "title": "The Integrated Circuit", "where": "Texas Instruments and Fairchild Semiconductor, USA", "who": "Jack Kilby and Robert Noyce", "era": "Electronic",
+      "history": "Working independently, Jack Kilby and Robert Noyce showed that transistors, resistors and capacitors could be made together on one piece of semiconductor material. Kilby received the Nobel Prize in Physics in 2000 for his part in the invention.",
+      "principle": "Instead of wiring separate components together, a whole circuit is built into a single chip of silicon, connected by tiny conducting paths.",
+      "impact": "The microchip became a vital component of computers and almost all electronic equipment.",
+      "before": "Circuits were assembled from many separate parts by hand.",
+      "after": "Complete circuits could be mass-produced, smaller and cheaper every year.",
+      "connections": ["cpu"],
+      "refs": ["nobel-kilby"]
+    },
+    {
+      "id": "cpu", "year": 1971, "date": "November 1971", "title": "The Microprocessor", "where": "Intel, Santa Clara, USA", "who": "Intel engineers including Federico Faggin, Ted Hoff, Stan Mazor and Masatoshi Shima", "era": "Digital",
+      "history": "The Intel 4004, launched in November 1971, was the first commercially available microprocessor: a complete processor on a single chip.",
+      "principle": "All parts of a computer's central processing unit — arithmetic, control and registers — are placed on one integrated circuit that runs a stored program.",
+      "impact": "Intel notes that the fingernail-sized 4004 delivered the computing power of the first electronic computer of 1946, which filled a room.",
+      "before": "Computers filled rooms and belonged to institutions.",
+      "after": "Processors could be built into calculators, then personal computers and almost every device.",
+      "connections": ["internet", "ai"],
+      "refs": ["intel-4004"]
+    },
+    {
+      "id": "internet", "year": 1969, "date": "1969", "title": "ARPANET — the Early Internet", "where": "UCLA and other U.S. research sites", "who": "DARPA-funded researchers", "era": "Digital",
+      "history": "In September 1969 the first packet switch was installed at UCLA and the first host computer was connected. By the end of 1969 four host computers were linked into the initial ARPANET.",
+      "principle": "Messages are broken into small packets that travel independently across a network of connected computers and are reassembled at the destination.",
+      "impact": "The open, packet-switched design grew into the global Internet.",
+      "before": "Computers worked alone or through fixed, dedicated connections.",
+      "after": "Computers anywhere could exchange data through a shared network.",
+      "connections": ["web"],
+      "refs": ["isoc-history"]
+    },
+    {
+      "id": "web", "year": 1989, "date": "March 1989", "title": "The World Wide Web", "where": "CERN, near Geneva", "who": "Tim Berners-Lee", "era": "Digital",
+      "history": "Tim Berners-Lee wrote the first proposal for the World Wide Web at CERN in March 1989. By the end of 1990 the first web server and browser were running at CERN.",
+      "principle": "Documents on the Internet are linked by hypertext. Each page has an address (URL), is sent with the HTTP protocol and is written in HTML, so a browser can follow links from one page to the next.",
+      "impact": "The Web turned the Internet into a universal information space that anyone with a browser could use.",
+      "before": "Information on networks was hard to find and used by specialists.",
+      "after": "Publishing and reading information became open to everyone.",
+      "connections": ["ai"],
+      "refs": ["cern-web"]
+    },
+    {
+      "id": "ai", "year": 1956, "date": "1956", "title": "Artificial Intelligence", "where": "Dartmouth College, Hanover, USA", "who": "John McCarthy, Marvin Minsky, Nathaniel Rochester and Claude Shannon", "era": "Digital",
+      "history": "The term “artificial intelligence” was introduced in the 1955 proposal for the Dartmouth Summer Research Project on Artificial Intelligence, held in 1956. The workshop is regarded as the birth of AI as a field of research.",
+      "principle": "Computers are programmed to perform tasks that normally require human intelligence, such as reasoning, learning from data, and understanding language.",
+      "impact": "AI research grew from a workshop idea into technologies used in translation, medicine, engineering and education.",
+      "before": "Machines followed only fixed, explicit instructions.",
+      "after": "Systems can learn patterns from data and assist people with complex decisions.",
+      "connections": [],
+      "refs": ["dartmouth-ai"]
+    }
+  ],
+  "electronicsMap": [
+    { "id": "bulb", "stage": "Electric power", "role": "Electricity reaches homes and cities" },
+    { "id": "telephone", "stage": "Signals on wires", "role": "Sound becomes an electric signal" },
+    { "id": "transistor", "stage": "Solid-state switch", "role": "A semiconductor amplifies and switches" },
+    { "id": "ic", "stage": "Integration", "role": "Whole circuits on one chip" },
+    { "id": "cpu", "stage": "Computation on a chip", "role": "A processor on one chip" },
+    { "id": "internet", "stage": "Networks", "role": "Computers exchange packets" },
+    { "id": "web", "stage": "Information space", "role": "Linked documents for everyone" },
+    { "id": "ai", "stage": "Learning systems", "role": "Software that learns from data" }
+  ]
+}

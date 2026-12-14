@@ -1,0 +1,70 @@
+/* ==========================================================================
+   Print: hide site chrome and motion; dedicated layouts for A4 / A3 / A2
+   ========================================================================== */
+.print-only { display: none; }
+
+@media print {
+  :root { color-scheme: light; }
+  html, body { background: #fff !important; color: #000 !important; }
+  *, *::before, *::after { animation: none !important; transition: none !important; box-shadow: none !important; }
+  .site-header, .site-footer, .module-bar, .pager, .net-pill, .toast, .scrim, .drawer, .intro, .no-print,
+  .hero__canvas-wrap, button.btn, a.btn, .tabs { display: none !important; }
+  .page { padding-top: 0 !important; }
+  a { color: #000; text-decoration: underline; }
+  .reveal { opacity: 1 !important; transform: none !important; }
+
+  /* Default (any page): readable black-on-white document */
+  body:not([class*='print-']) .module-hero, body:not([class*='print-']) .section, body:not([class*='print-']) .section--tight { padding: 12mm 0 !important; border: 0 !important; background: none !important; }
+  body:not([class*='print-']) h1, body:not([class*='print-']) h2, body:not([class*='print-']) h3, body:not([class*='print-']) h4 { color: #000 !important; break-after: avoid; }
+  body:not([class*='print-']) .muted, body:not([class*='print-']) .lead { color: #333 !important; }
+
+  /* Dedicated print layouts (PrintSheet portals): print the matching sheet alone */
+  body[class*='print-'] > *:not(.print-only) { display: none !important; }
+  body.print-leaflet > .print-only.print-leaflet,
+  body.print-report > .print-only.print-report,
+  body.print-a3 > .print-only.print-a3,
+  body.print-a2 > .print-only.print-a2 { display: block !important; }
+  body[class*='print-'] > .print-only { color: #000; }
+
+  /* A4 survey report */
+  .sv-report { padding: 14mm 16mm; font-family: Inter, Arial, sans-serif; font-size: 10pt; }
+  .sv-report h1 { font-size: 20pt; margin: 0 0 4mm; color: #050B14; }
+  .sv-report h3 { font-size: 11pt; margin: 6mm 0 2mm; color: #050B14; }
+  .sv-report__q { break-inside: avoid; }
+  .sv-report table { width: 100%; border-collapse: collapse; }
+  .sv-report td { padding: 1.2mm 2mm; border-bottom: 0.2mm solid #CBD5E1; }
+  .sv-report td.num { text-align: right; width: 18mm; font-variant-numeric: tabular-nums; }
+  .sv-report td.barcell { width: 50mm; }
+  .sv-report td.barcell span { display: block; height: 3mm; background: #00A3C4; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .sv-report .small { font-size: 8pt; color: #475569; }
+
+  /* Leaflet: two A4 landscape pages */
+  .leaflet-print .leaflet { box-shadow: none; zoom: 1; page-break-after: always; break-after: page; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .leaflet-print .leaflet:last-child { page-break-after: auto; break-after: auto; }
+
+  /* A3 fishbone */
+  .fb-print { padding: 12mm 14mm; font-family: Inter, Arial, sans-serif; color: #0B1628; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .fb-print h1 { font-size: 24pt; margin: 0; color: #050B14; }
+  .fb-print__sub { font-size: 9pt; color: #475569; margin: 2mm 0 4mm; }
+  .fb-print .fishbone { width: 100%; min-width: 0; height: auto; }
+  .fb-print__cols { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4mm 8mm; font-size: 8pt; margin-top: 4mm; }
+  .fb-print__cols h3 { font-size: 10pt; margin: 0 0 1mm; color: #050B14; }
+  .fb-print__cols ul { margin: 0; padding-left: 4mm; }
+
+  /* A2 timeline infographic */
+  .tl-print { padding: 16mm 18mm; font-family: Inter, Arial, sans-serif; color: #0B1628; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .tl-print__head h1 { font-size: 40pt; margin: 0; color: #050B14; letter-spacing: -0.02em; }
+  .tl-print__head p { font-size: 11pt; color: #475569; margin: 3mm 0 0; }
+  .tl-print__axis { position: relative; height: 26mm; margin: 10mm 0 8mm; border-bottom: 1.2mm solid #050B14; }
+  .tl-print__axis span { position: absolute; bottom: 2mm; transform: translateX(-50%); font-size: 8pt; text-align: center; width: 30mm; }
+  .tl-print__axis span b { display: block; font-size: 12pt; color: #00A3C4; }
+  .tl-print__grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6mm; }
+  .tl-print__grid article { border-top: 1.2mm solid #00A3C4; padding-top: 3mm; break-inside: avoid; }
+  .tl-print__grid h2 { font-size: 13pt; margin: 0 0 2mm; color: #050B14; }
+  .tl-print__grid h2 span { color: #C98A2E; }
+  .tl-print__grid dl { margin: 0; font-size: 8.4pt; }
+  .tl-print__grid dt { font-weight: 700; font-size: 7pt; letter-spacing: 0.08em; color: #00A3C4; margin-top: 1.6mm; }
+  .tl-print__grid dd { margin: 0; }
+  .tl-print__dep { font-size: 7.5pt; color: #475569; margin-top: 2mm; }
+  .tl-print__src { margin-top: 8mm; font-size: 7.5pt; color: #475569; }
+}

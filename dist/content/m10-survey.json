@@ -1,0 +1,27 @@
+{
+  "status": "draft",
+  "title": "Are We Using the Internet, or Is It Using Us?",
+  "intro": "This anonymous survey is part of an English Language project at Islam Karimov Tashkent State Technical University. It takes about three minutes. No names, emails or IP addresses are stored.",
+  "draftNotice": "These are draft questions awaiting final approval. While the survey is in draft, submitted answers are stored as test responses and are not counted in the results.",
+  "filters": ["course", "faculty"],
+  "questions": [
+    { "id": "course", "type": "single", "required": true, "text": "Which year of study are you in?", "options": [
+      { "id": "y1", "label": "1st year" }, { "id": "y2", "label": "2nd year" }, { "id": "y3", "label": "3rd year" }, { "id": "y4", "label": "4th year" }, { "id": "master", "label": "Master's" } ] },
+    { "id": "faculty", "type": "single", "required": false, "text": "Which area do you study?", "options": [
+      { "id": "electronics", "label": "Electronics & automation" }, { "id": "it", "label": "Computer science & IT" }, { "id": "energy", "label": "Energy" }, { "id": "mechanical", "label": "Mechanical engineering" }, { "id": "other", "label": "Other" } ] },
+    { "id": "hours", "type": "single", "required": true, "text": "On a typical day, how many hours do you spend online (study and leisure together)?", "options": [
+      { "id": "lt2", "label": "Less than 2 hours" }, { "id": "2to4", "label": "2–4 hours" }, { "id": "4to6", "label": "4–6 hours" }, { "id": "6to8", "label": "6–8 hours" }, { "id": "gt8", "label": "More than 8 hours" } ] },
+    { "id": "purposes", "type": "multi", "required": true, "max": 3, "text": "What do you mainly use the internet for? (choose up to 3)", "options": [
+      { "id": "study", "label": "Study and research" }, { "id": "social", "label": "Social media" }, { "id": "messaging", "label": "Messaging" }, { "id": "video", "label": "Video and streaming" }, { "id": "games", "label": "Games" }, { "id": "news", "label": "News" }, { "id": "shopping", "label": "Shopping and services" }, { "id": "work", "label": "Work or freelancing" } ] },
+    { "id": "split", "type": "single", "required": true, "text": "Roughly how is your online time divided between study and leisure?", "stackedGroup": "time-split", "options": [
+      { "id": "mostly-study", "label": "Mostly study" }, { "id": "balanced", "label": "About half and half" }, { "id": "mostly-leisure", "label": "Mostly leisure" } ] },
+    { "id": "first-check", "type": "single", "required": true, "text": "How soon after waking up do you usually check your phone?", "options": [
+      { "id": "immediately", "label": "Immediately" }, { "id": "15min", "label": "Within 15 minutes" }, { "id": "hour", "label": "Within an hour" }, { "id": "later", "label": "Later than an hour" } ] },
+    { "id": "control", "type": "scale", "required": true, "min": 1, "max": 5, "minLabel": "It controls me", "maxLabel": "I control it", "text": "How much do you feel in control of your internet use?" },
+    { "id": "focus", "type": "single", "required": true, "text": "Do notifications interrupt your studying?", "options": [
+      { "id": "often", "label": "Often" }, { "id": "sometimes", "label": "Sometimes" }, { "id": "rarely", "label": "Rarely" }, { "id": "never", "label": "Never" } ] },
+    { "id": "detox", "type": "single", "required": true, "text": "Have you ever tried to reduce your screen time on purpose?", "options": [
+      { "id": "yes-worked", "label": "Yes, and it worked" }, { "id": "yes-failed", "label": "Yes, but it did not last" }, { "id": "no-want", "label": "No, but I would like to" }, { "id": "no-need", "label": "No, I don't need to" } ] },
+    { "id": "comment", "type": "text", "required": false, "maxLength": 400, "text": "In one sentence: is the internet using you, or are you using it?" }
+  ]
+}

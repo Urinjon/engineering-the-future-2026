@@ -1,0 +1,1 @@
+import{a as p}from"./chunk-2LIX4K3Y.js";import{b as t,m as r}from"./chunk-NJMQF7KV.js";var e=t(p(),1),i=t(r(),1);function c({kind:n,className:o="",children:a}){return(0,e.createPortal)((0,i.jsx)("div",{className:`print-only ${n} ${o}`,children:a}),document.body)}export{c as a};

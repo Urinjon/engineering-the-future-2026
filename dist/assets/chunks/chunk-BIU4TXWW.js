@@ -1,0 +1,1 @@
+var e="etf2026:";function n(t,r){try{let o=window.localStorage.getItem(e+t);return o==null?r:JSON.parse(o)}catch{return r}}function a(t,r){try{return window.localStorage.setItem(e+t,JSON.stringify(r)),!0}catch{return!1}}function c(t){try{window.localStorage.removeItem(e+t)}catch{}}export{n as a,a as b,c};

@@ -1,0 +1,56 @@
+{
+  "status": "draft",
+  "note": "Concept content: a vision of a future campus, not a description of an existing university.",
+  "conference": { "held": false, "platform": "", "date": "", "recordingUrl": "" },
+  "districts": [
+    {
+      "id": "ai-classrooms", "name": "AI-Powered Classrooms", "code": "D1",
+      "tagline": "Every lecture adapts to the room.",
+      "description": "Lecture halls where an AI teaching assistant follows the lesson in real time. It answers routine questions, generates practice tasks at each student's level and shows the lecturer which topics the group has not understood yet.",
+      "features": ["Live transcription and translation of every lecture", "Instant practice questions after each topic", "Dashboard of group understanding for the lecturer"],
+      "notes": "Start with the familiar: a lecture hall. Explain that the AI does not replace the teacher; it gives the teacher better information."
+    },
+    {
+      "id": "smart-labs", "name": "Smart Engineering Laboratories", "code": "D2",
+      "tagline": "Experiments that start in simulation.",
+      "description": "Laboratories where every experiment has a digital twin. Students test a circuit or a control system in simulation first, then run it on real equipment that records measurements automatically.",
+      "features": ["Digital twins of lab equipment", "Remote access to instruments 24/7", "Automatic logging of measurements and safety checks"],
+      "notes": "Connect to our own field: electronics and instrumentation. Measurements are recorded automatically, so students spend time on analysis."
+    },
+    {
+      "id": "xr", "name": "Virtual & Augmented Reality Studio", "code": "D3",
+      "tagline": "See inside the machine.",
+      "description": "An XR studio where students walk through a power plant, look inside a microchip or assemble a robot in mixed reality before touching real hardware.",
+      "features": ["Shared virtual field trips", "AR overlays on real equipment", "Safe training for dangerous procedures"],
+      "notes": "Emphasise safety: dangerous or expensive procedures can be practised virtually first."
+    },
+    {
+      "id": "autonomous", "name": "Autonomous Campus Systems", "code": "D4",
+      "tagline": "A campus that runs itself.",
+      "description": "Self-driving shuttles, delivery robots and a building management system that controls light, heating and security automatically according to timetables and occupancy.",
+      "features": ["Autonomous shuttles between buildings", "Occupancy-based heating and lighting", "Robotic delivery for the library and labs"],
+      "notes": "The campus itself becomes a learning object: students can study the systems that run it."
+    },
+    {
+      "id": "personalised", "name": "Personalised Education Hub", "code": "D5",
+      "tagline": "One university, a different path for every student.",
+      "description": "Advisors and learning analytics help each student build an individual route: core courses, chosen modules, projects with industry and micro-credentials that are recognised by employers.",
+      "features": ["Individual learning routes", "Project-based modules with industry partners", "Micro-credentials alongside the diploma"],
+      "notes": "Personalisation means choice with guidance, not learning alone."
+    },
+    {
+      "id": "library", "name": "Digital Library", "code": "D6",
+      "tagline": "All knowledge, one search away.",
+      "description": "A library that is open everywhere: digital books, research databases and lecture recordings with intelligent search, plus quiet physical spaces for concentration and group work.",
+      "features": ["Semantic search across books, papers and lectures", "Open access to university research", "Bookable rooms for focused and group study"],
+      "notes": "The building does not disappear — it becomes a place for people, while the collection becomes digital."
+    },
+    {
+      "id": "sustainable", "name": "Sustainable Infrastructure", "code": "D7",
+      "tagline": "A campus that produces more energy than it uses.",
+      "description": "Solar roofs, wind turbines, energy storage and water recycling, all monitored by students as part of their engineering courses.",
+      "features": ["Solar and wind generation on site", "Battery storage and a smart microgrid", "Rainwater collection and greywater recycling"],
+      "notes": "Close with responsibility: engineers of the future must build systems that protect the environment."
+    }
+  ]
+}

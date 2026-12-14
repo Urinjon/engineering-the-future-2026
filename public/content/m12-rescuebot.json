@@ -1,0 +1,46 @@
+{
+  "status": "draft",
+  "conceptNotice": "RescueBot is an engineering concept developed for this portfolio. It is not a manufactured product. All parameters below are conceptual design targets, not measured values.",
+  "name": "RescueBot",
+  "model": "RB-1 Concept",
+  "tagline": "A robot that saves lives.",
+  "pitch": "When a building collapses, the first hours decide everything. RescueBot goes where rescuers cannot go safely yet: it searches, listens, measures the air and sends a live picture back to the team.",
+  "parts": [
+    { "id": "lidar", "name": "360° LiDAR scanner", "group": "Sensors", "text": "Builds a 3D map of the space around the robot so the operator can see the shape of a collapsed room, even in smoke or darkness." },
+    { "id": "camera", "name": "Camera head (visible + thermal)", "group": "Camera system", "text": "Two cameras on a pan-tilt head: a visible-light camera for detail and a thermal camera that detects the body heat of people under debris." },
+    { "id": "mast", "name": "Telescopic mast", "group": "Camera system", "text": "Raises the camera head to look over obstacles and into gaps." },
+    { "id": "gas", "name": "Gas and air-quality sensors", "group": "Sensors", "text": "Measure carbon monoxide, oxygen level and flammable gases, so rescuers know whether the air is safe before they enter." },
+    { "id": "audio", "name": "Microphone array and speaker", "group": "Sensors", "text": "Detects voices and knocking, and lets the operator talk to a trapped person to calm and guide them." },
+    { "id": "antenna", "name": "Mesh radio antenna", "group": "Communication", "text": "Connects to the operator station; additional relay nodes can be dropped along the route to keep the signal inside buildings." },
+    { "id": "body", "name": "Sealed body: computer and battery", "group": "Control", "text": "A dust- and water-resistant housing with the onboard computer, the navigation unit and a swappable battery pack." },
+    { "id": "tracks", "name": "Rubber track drive", "group": "Locomotion", "text": "Two independently driven tracks with flippers let the robot climb debris and stairs and turn on the spot." }
+  ],
+  "subsystems": [
+    { "id": "locomotion", "title": "Locomotion", "icon": "rotate", "text": "Twin rubber tracks, each with its own electric motor. Differential steering turns the robot on the spot; front flippers lift it over debris and up stairs." },
+    { "id": "control", "title": "Control architecture", "icon": "cpu", "text": "An onboard computer fuses LiDAR, camera and motion data. The operator drives remotely; if the radio link is lost, the robot stops and returns along its recorded path." },
+    { "id": "camera", "title": "Camera system", "icon": "eye", "text": "A pan-tilt head with visible and thermal cameras and LED lighting, mounted on a telescopic mast for a view over obstacles." },
+    { "id": "comms", "title": "Communication", "icon": "antenna", "text": "Encrypted mesh radio to the operator tablet, with drop-off relay nodes for deep inside buildings. Video, sensor data and two-way audio share the link." }
+  ],
+  "applications": [
+    { "title": "Collapsed buildings", "text": "Search voids after earthquakes and explosions." },
+    { "title": "Fires and smoke", "text": "Locate people and measure gases before firefighters enter." },
+    { "title": "Floods", "text": "Inspect flooded basements and tunnels." },
+    { "title": "Industrial accidents", "text": "Check chemical leaks and damaged plants remotely." }
+  ],
+  "specs": [
+    { "label": "Mass", "value": "≈ 25 kg" },
+    { "label": "Dimensions (L × W × H)", "value": "≈ 70 × 45 × 40 cm, mast lowered" },
+    { "label": "Top speed", "value": "≈ 1.5 m/s" },
+    { "label": "Operating time", "value": "≈ 3 h per battery pack" },
+    { "label": "Radio range", "value": "≈ 300 m line of sight, extended by relay nodes" },
+    { "label": "Obstacle / stair climbing", "value": "Steps up to ≈ 20 cm, slopes up to ≈ 35°" },
+    { "label": "Protection", "value": "Dust- and water-resistant housing (design target)" },
+    { "label": "Sensors", "value": "360° LiDAR, visible + thermal cameras, gas sensors, microphone array" }
+  ],
+  "leaflet": {
+    "cover": { "title": "RescueBot", "subtitle": "A Robot That Saves Lives", "line": "Engineering concept · RB-1" },
+    "intro": { "title": "Why RescueBot?", "text": "After an earthquake, a fire or an explosion, rescuers must find survivors quickly — but entering a damaged building is dangerous. RescueBot is a small tracked robot that enters first. It finds people, checks the air and shows the team a safe way in." },
+    "how": { "title": "How it works", "steps": ["The operator sends RescueBot into the building.", "LiDAR maps the space; the thermal camera looks for body heat.", "Microphones listen for voices; gas sensors check the air.", "Video and data return to the operator in real time."] },
+    "back": { "title": "Engineering concept", "text": "Designed as an independent work for the English Language course, Faculty of Electronics and Automation Engineering, Islam Karimov Tashkent State Technical University.", "author": "Ismoilova Farangiza · Group 30k-25" }
+  }
+}

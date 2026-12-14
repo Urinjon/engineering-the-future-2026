@@ -1,0 +1,218 @@
+{
+  "project": {
+    "name": "Engineering the Future",
+    "edition": "2026",
+    "slogan": "Explore. Create. Communicate.",
+    "type": "Interactive English Language & Engineering Portfolio",
+    "tagline": "A journey through inventions, innovation and the technologies shaping tomorrow."
+  },
+  "student": {
+    "fullName": "Farangiza Faxritdinovna Ismoilova",
+    "university": "Islam Karimov Tashkent State Technical University",
+    "faculty": "Electronics and Automation Engineering",
+    "field": "Electronics and Instrumentation",
+    "group": "30k-25",
+    "academicYear": "2026–2027",
+    "course": "Second Year",
+    "subject": "English Language",
+    "portfolio": "Engineering the Future"
+  },
+  "stats": { "projects": 8, "hours": 76 },
+  "modules": [
+    {
+      "id": "m09", "number": "09", "slug": "popular-inventions",
+      "title": "Popular Inventions",
+      "subtitle": "From the Wheel to Artificial Intelligence",
+      "exhibit": "Digital Museum of Inventions",
+      "academicTask": "A presentation about famous inventions.",
+      "academicObjective": "Present landmark inventions in English: their history, working principle and impact on human life.",
+      "summary": "A walk-through museum of twelve inventions, from the first wheels in Mesopotamia to the 1956 workshop that named artificial intelligence. Each exhibit opens into its history, its working principle and what changed before and after it.",
+      "status": "in-development",
+      "checklist": [
+        { "label": "Interactive timeline and exhibit panels", "done": true },
+        { "label": "Connections map and electronics evolution map", "done": true },
+        { "label": "Presentation mode", "done": true },
+        { "label": "Sourced exhibit texts (draft, verified references)", "done": true },
+        { "label": "Original Module 9 presentation integrated", "done": false },
+        { "label": "PDF and PowerPoint files attached", "done": false }
+      ],
+      "downloads": [
+        { "id": "m09-pptx", "title": "Popular Inventions — presentation", "format": "PPTX", "status": "in-preparation", "note": "Waiting for the original Module 9 presentation file." },
+        { "id": "m09-pdf", "title": "Popular Inventions — handout", "format": "PDF", "status": "in-preparation" }
+      ],
+      "references": ["wh-mesopotamia", "mit-gutenberg", "sm-watt", "loc-morse", "loc-bell", "nps-edison", "nps-edison-timeline", "nobel-1956", "nobel-kilby", "intel-4004", "isoc-history", "cern-web", "dartmouth-ai"]
+    },
+    {
+      "id": "m10", "number": "10", "slug": "internet-survey",
+      "title": "Internet Survey",
+      "subtitle": "Are We Using the Internet, or Is It Using Us?",
+      "exhibit": "Research Platform",
+      "academicTask": "Conduct a survey among students about internet use and analyse the results.",
+      "academicObjective": "Design an English-language questionnaire, collect anonymous responses and report the findings with evidence.",
+      "summary": "A working research instrument: an anonymous questionnaire that students answer from their phones via QR code, with results counted automatically and explored in a live dashboard.",
+      "status": "in-development",
+      "checklist": [
+        { "label": "Questionnaire engine with anonymous responses", "done": true },
+        { "label": "QR code and mobile response page", "done": true },
+        { "label": "Server storage, automatic counting, filters", "done": true },
+        { "label": "CSV export and printable PDF report", "done": true },
+        { "label": "Final questions approved", "done": false },
+        { "label": "Real responses collected", "done": false },
+        { "label": "Photo / video evidence added", "done": false }
+      ],
+      "downloads": [
+        { "id": "m10-report", "title": "Internet Survey — report", "format": "PDF", "status": "in-preparation", "note": "Generated from real responses once the survey has been carried out." }
+      ],
+      "references": []
+    },
+    {
+      "id": "m11", "number": "11", "slug": "university-2050",
+      "title": "University 2050",
+      "subtitle": "The Future of Education",
+      "exhibit": "Virtual Campus",
+      "academicTask": "Prepare a presentation on one of the studied topics and present it via a video-conferencing platform.",
+      "academicObjective": "Describe a future university in English and deliver the presentation online.",
+      "summary": "A concept campus for the year 2050. Seven districts, from AI-powered classrooms to sustainable infrastructure, open into short briefings. A presenter console is set up for delivering the talk over Zoom or Google Meet.",
+      "status": "in-development",
+      "checklist": [
+        { "label": "Interactive 2.5D campus map", "done": true },
+        { "label": "Concept briefings for seven districts", "done": true },
+        { "label": "Fullscreen presentation and presenter console", "done": true },
+        { "label": "Final presentation text approved", "done": false },
+        { "label": "Video-conference session held", "done": false }
+      ],
+      "downloads": [
+        { "id": "m11-pptx", "title": "University 2050 — presentation", "format": "PPTX", "status": "in-preparation" }
+      ],
+      "references": []
+    },
+    {
+      "id": "m12", "number": "12", "slug": "rescuebot",
+      "title": "RescueBot",
+      "subtitle": "A Robot That Saves Lives",
+      "exhibit": "Product Launch",
+      "academicTask": "Prepare a leaflet about one type of robot.",
+      "academicObjective": "Present an engineering concept in clear technical English and in a printed leaflet format.",
+      "summary": "An engineering concept for a search-and-monitoring robot for emergency sites. Rotate the model, open the exploded view, inspect the subsystems and print the two-sided tri-fold leaflet.",
+      "status": "in-development",
+      "checklist": [
+        { "label": "Rotatable 360° concept model", "done": true },
+        { "label": "Exploded view and subsystem hotspots", "done": true },
+        { "label": "Conceptual specification table", "done": true },
+        { "label": "Two-sided A4 tri-fold leaflet (print-ready)", "done": true },
+        { "label": "Leaflet text approved", "done": false }
+      ],
+      "downloads": [
+        { "id": "m12-leaflet", "title": "RescueBot — tri-fold leaflet (A4, two-sided)", "format": "PDF", "status": "available", "generated": "rescuebot-leaflet", "note": "Opens the print-ready leaflet. Choose “Save as PDF” in the print dialog." }
+      ],
+      "references": []
+    },
+    {
+      "id": "m13", "number": "13", "slug": "smart-city",
+      "title": "Mission: Save the Smart City",
+      "subtitle": "A Team Game for Technical English",
+      "exhibit": "Learning Game",
+      "academicTask": "Prepare an ICT-based English exercise for group work.",
+      "academicObjective": "Practise technical English vocabulary, reading and grammar through collaborative problem solving.",
+      "summary": "Seven districts of a virtual city have failed. Solve technical English tasks to restore the hospital, the grid, the water supply and more. Single-player or team competition, timer, levels and a live City Health indicator.",
+      "status": "in-development",
+      "checklist": [
+        { "label": "Game engine: 7 task types, timer, scoring, levels", "done": true },
+        { "label": "Single-player and team competition modes", "done": true },
+        { "label": "Living city map and City Health indicator", "done": true },
+        { "label": "Teacher question editor, import / export", "done": true },
+        { "label": "Starter question bank (35 items, editable)", "done": true },
+        { "label": "Final question bank approved", "done": false }
+      ],
+      "downloads": [
+        { "id": "m13-bank", "title": "Smart City — question bank", "format": "JSON", "status": "available", "file": "content/m13-smart-city.json" }
+      ],
+      "references": []
+    },
+    {
+      "id": "m14", "number": "14", "slug": "learning-journey",
+      "title": "My Learning Journey",
+      "subtitle": "From Tasks to Transformation",
+      "exhibit": "Digital Journal",
+      "academicTask": "Reflective writing.",
+      "academicObjective": "Reflect in English on the semester: what was learned, how, and what comes next.",
+      "summary": "An editorial journal that connects the eight projects of the semester into one reflective story.",
+      "status": "content-in-preparation",
+      "checklist": [
+        { "label": "Editorial layout and seven chapters", "done": true },
+        { "label": "Project timeline linked to all modules", "done": true },
+        { "label": "Reflective essay text", "done": false }
+      ],
+      "downloads": [
+        { "id": "m14-essay", "title": "Reflective Writing", "format": "PDF", "status": "in-preparation" }
+      ],
+      "references": []
+    },
+    {
+      "id": "m15", "number": "15", "slug": "technology-timeline",
+      "title": "Technologies That Changed Life",
+      "subtitle": "The Timeline of Human Progress",
+      "exhibit": "Spatial Timeline",
+      "academicTask": "Prepare a timeline using the Kipling method (Who? What? When? Where? Why? How?).",
+      "academicObjective": "Analyse key technologies with the six Kipling questions and show how they depend on each other.",
+      "summary": "A zoomable, draggable timeline from 1844 to 1989. Every milestone answers the six Kipling questions, and dependency lines show which technology made the next one possible.",
+      "status": "in-development",
+      "checklist": [
+        { "label": "Zoom / drag timeline with era navigation", "done": true },
+        { "label": "Kipling six-question panels for 10 milestones", "done": true },
+        { "label": "Dependency connections", "done": true },
+        { "label": "Printable A2 infographic", "done": true },
+        { "label": "Milestone selection approved", "done": false }
+      ],
+      "downloads": [
+        { "id": "m15-a2", "title": "Technology Timeline — A2 infographic", "format": "PDF", "status": "available", "generated": "timeline-a2", "note": "Opens the A2 print layout. Choose “Save as PDF” in the print dialog." }
+      ],
+      "references": ["loc-morse", "loc-bell", "nps-edison-timeline", "si-wright", "penn-eniac", "nobel-1956", "nasa-sputnik", "isoc-history", "npr-cooper", "cern-web"]
+    },
+    {
+      "id": "m16", "number": "16", "slug": "smart-homes",
+      "title": "Technical Innovation",
+      "subtitle": "Smart Homes: Solving Real-Life Problems",
+      "exhibit": "Fishbone Analysis",
+      "academicTask": "Describe a technical innovation with a Fishbone (Ishikawa) diagram.",
+      "academicObjective": "Separate a problem into root-cause categories and match each cause to an innovative solution.",
+      "summary": "An interactive Ishikawa diagram. The head names the problem, six bones hold the causes, and every cause opens to the smart-home solution that addresses it.",
+      "status": "in-development",
+      "checklist": [
+        { "label": "Interactive fishbone diagram", "done": true },
+        { "label": "Six cause categories with solutions", "done": true },
+        { "label": "Problem–solution comparison", "done": true },
+        { "label": "SVG export and A3 print layout", "done": true },
+        { "label": "Analysis text approved", "done": false }
+      ],
+      "downloads": [
+        { "id": "m16-svg", "title": "Fishbone Diagram", "format": "SVG", "status": "available", "generated": "fishbone-svg" },
+        { "id": "m16-a3", "title": "Fishbone Diagram — A3 print", "format": "PDF", "status": "available", "generated": "fishbone-a3", "note": "Opens the A3 print layout. Choose “Save as PDF” in the print dialog." }
+      ],
+      "references": []
+    }
+  ],
+  "centralDownloads": [
+    { "id": "brand-guide", "title": "Brand Identity Guide", "format": "PDF", "status": "available", "file": "downloads/brand-identity-guide.pdf" },
+    { "id": "portfolio-complete", "title": "Complete Academic Portfolio", "format": "PDF", "status": "in-preparation", "note": "Assembled when all eight modules have approved content." }
+  ],
+  "references": [
+    { "id": "wh-mesopotamia", "kind": "historical", "title": "Mesopotamian Inventions", "publisher": "World History Encyclopedia", "url": "https://www.worldhistory.org/article/1859/mesopotamian-inventions/" },
+    { "id": "mit-gutenberg", "kind": "university", "title": "Johann Gutenberg — Movable Type Printing Press", "publisher": "Lemelson-MIT Program, Massachusetts Institute of Technology", "url": "https://lemelson.mit.edu/resources/johann-gutenberg" },
+    { "id": "sm-watt", "kind": "organisation", "title": "James Watt and the separate condenser", "publisher": "Science Museum, London", "url": "https://blog.sciencemuseum.org.uk/james-watt-and-the-separate-condenser" },
+    { "id": "loc-morse", "kind": "organisation", "title": "Today in History — May 24: What Hath God Wrought?", "publisher": "Library of Congress", "url": "https://www.loc.gov/item/today-in-history/may-24/" },
+    { "id": "loc-bell", "kind": "organisation", "title": "Alexander Graham Bell Family Papers — Collection Highlights", "publisher": "Library of Congress", "url": "https://www.loc.gov/collections/alexander-graham-bell-papers/articles-and-essays/collection-highlights/" },
+    { "id": "nps-edison", "kind": "organisation", "title": "The Electric Light System", "publisher": "Thomas Edison National Historical Park, U.S. National Park Service", "url": "https://www.nps.gov/edis/learn/kidsyouth/the-electric-light-system-phonograph-motion-pictures.htm" },
+    { "id": "nps-edison-timeline", "kind": "organisation", "title": "Timeline of Edison and His Inventions", "publisher": "Thomas Edison National Historical Park, U.S. National Park Service", "url": "https://www.nps.gov/edis/learn/kidsyouth/timeline-of-edison-and-his-inventions.htm" },
+    { "id": "nobel-1956", "kind": "organisation", "title": "The Nobel Prize in Physics 1956", "publisher": "NobelPrize.org", "url": "https://www.nobelprize.org/prizes/physics/1956/summary/" },
+    { "id": "nobel-kilby", "kind": "organisation", "title": "Jack S. Kilby — Facts (Nobel Prize in Physics 2000)", "publisher": "NobelPrize.org", "url": "https://www.nobelprize.org/prizes/physics/2000/kilby/facts/" },
+    { "id": "intel-4004", "kind": "company", "title": "Intel's First Microprocessor — the Intel 4004", "publisher": "Intel Corporation", "url": "https://www.intel.com/content/www/us/en/history/museum-story-of-intel-4004.html" },
+    { "id": "isoc-history", "kind": "organisation", "title": "A Brief History of the Internet", "publisher": "Internet Society", "url": "https://www.internetsociety.org/internet/history-internet/brief-history-internet/" },
+    { "id": "cern-web", "kind": "organisation", "title": "A short history of the Web", "publisher": "CERN", "url": "https://home.cern/science/computing/birth-web/short-history-web" },
+    { "id": "dartmouth-ai", "kind": "university", "title": "Artificial Intelligence Coined at Dartmouth", "publisher": "Dartmouth College", "url": "https://home.dartmouth.edu/about/artificial-intelligence-ai-coined-dartmouth" },
+    { "id": "si-wright", "kind": "organisation", "title": "1903 Wright Flyer", "publisher": "Smithsonian National Air and Space Museum", "url": "https://www.si.edu/object/1903-wright-flyer%3Anasm_A19610048000" },
+    { "id": "penn-eniac", "kind": "university", "title": "Celebrating Penn Engineering History: ENIAC", "publisher": "University of Pennsylvania, School of Engineering and Applied Science", "url": "https://www.seas.upenn.edu/about/history-heritage/eniac/" },
+    { "id": "nasa-sputnik", "kind": "organisation", "title": "Sputnik and the Dawn of the Space Age", "publisher": "NASA History Office", "url": "https://www.nasa.gov/history/sputnik/index.html" },
+    { "id": "npr-cooper", "kind": "publication", "title": "50 years ago, Martin Cooper made the first cellphone call", "publisher": "NPR", "url": "https://www.npr.org/2023/04/03/1167815751/50-years-ago-martin-cooper-made-the-first-cell-phone-call" }
+  ]
+}

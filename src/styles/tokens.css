@@ -1,0 +1,65 @@
+/* ==========================================================================
+   ENGINEERING THE FUTURE — design tokens
+   Brand palette is fixed by the brief. Do not change without a reason.
+   ========================================================================== */
+
+:root {
+  /* Brand */
+  --deep-space: #050B14;
+  --midnight: #0B1628;
+  --cyan: #00C8EF;
+  --amber: #FFB547;
+  --white: #F5F8FC;
+  --muted: #94A3B8;
+
+  /* Derived (tints of brand colours only) */
+  --midnight-2: #0F1D33;
+  --line: rgba(148, 163, 184, 0.16);
+  --line-strong: rgba(148, 163, 184, 0.32);
+  --cyan-10: rgba(0, 200, 239, 0.10);
+  --cyan-20: rgba(0, 200, 239, 0.20);
+  --cyan-40: rgba(0, 200, 239, 0.40);
+  --amber-12: rgba(255, 181, 71, 0.12);
+  --amber-30: rgba(255, 181, 71, 0.30);
+  --white-70: rgba(245, 248, 252, 0.72);
+  --danger: #FF6B6B;
+  --ok: #3DDC97;
+
+  /* Type */
+  --font-display: 'Inter Display', 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-body: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono: 'ETF Mono', ui-monospace, 'Cascadia Mono', Consolas, monospace;
+
+  --fs-micro: 0.6875rem;   /* 11 */
+  --fs-small: 0.8125rem;   /* 13 */
+  --fs-body: 1rem;         /* 16 */
+  --fs-lead: clamp(1.0625rem, 0.95rem + 0.5vw, 1.3125rem);
+  --fs-h4: clamp(1.125rem, 1rem + 0.4vw, 1.375rem);
+  --fs-h3: clamp(1.375rem, 1.1rem + 1vw, 1.875rem);
+  --fs-h2: clamp(1.875rem, 1.3rem + 2.4vw, 3.25rem);
+  --fs-h1: clamp(2.5rem, 1.4rem + 5vw, 6rem);
+  --fs-mega: clamp(3rem, 1rem + 8vw, 9.5rem);
+
+  /* Space — 4px base */
+  --s1: 4px; --s2: 8px; --s3: 12px; --s4: 16px; --s5: 24px; --s6: 32px; --s7: 48px; --s8: 64px; --s9: 96px; --s10: 128px;
+  --gutter: clamp(20px, 4vw, 64px);
+  --maxw: 1440px;
+  --header-h: 64px;
+
+  /* Shape — engineering drawings: near-square corners */
+  --r1: 2px;
+  --r2: 4px;
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --t-fast: 160ms;
+  --t-med: 320ms;
+  --t-slow: 640ms;
+
+  color-scheme: dark;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root { --t-fast: 0ms; --t-med: 0ms; --t-slow: 0ms; }
+}

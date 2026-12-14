@@ -1,0 +1,14 @@
+{
+  "status": "content-in-preparation",
+  "note": "The reflective essay will be written from the student's real experience of the semester and added here. Nothing in this journal is invented.",
+  "issue": "Semester journal · 2026–2027",
+  "chapters": [
+    { "id": "began", "title": "Where My Journey Began", "status": "in-preparation", "text": "", "guide": ["My level of English and my expectations at the start of the semester", "Why technical English matters for an electronics engineer"] },
+    { "id": "technology", "title": "Learning Through Technology", "status": "in-preparation", "text": "", "guide": ["Digital tools used during the eight projects", "What changed when English was learned through real tasks"] },
+    { "id": "challenges", "title": "Challenges and Discoveries", "status": "in-preparation", "text": "", "guide": ["The most difficult task and how it was solved", "Unexpected discoveries"] },
+    { "id": "projects", "title": "My Academic Projects", "status": "in-preparation", "text": "", "guide": ["What each of the eight independent works taught me"] },
+    { "id": "skills", "title": "Skills I Developed", "status": "in-preparation", "text": "", "guide": ["Language skills: vocabulary, writing, speaking, presenting", "Engineering and digital skills"] },
+    { "id": "ahead", "title": "Looking Ahead", "status": "in-preparation", "text": "", "guide": ["Goals for the next semester and for my future profession"] },
+    { "id": "final", "title": "Final Reflection", "status": "in-preparation", "text": "", "guide": ["The main lesson of the semester, in one paragraph"] }
+  ]
+}

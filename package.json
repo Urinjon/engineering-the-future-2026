@@ -1,0 +1,28 @@
+{
+  "name": "engineering-the-future-2026",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ENGINEERING THE FUTURE — 2026. Interactive English Language & Engineering Portfolio.",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "dev": "node scripts/build.mjs --watch",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "start": "node server/server.mjs",
+    "test": "tsx --test tests/unit/*.test.ts",
+    "test:e2e": "node tests/e2e/run.mjs"
+  },
+  "dependencies": {
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "esbuild": "^0.28.0",
+    "playwright": "^1.50.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  },
+  "engines": { "node": ">=20" }
+}
