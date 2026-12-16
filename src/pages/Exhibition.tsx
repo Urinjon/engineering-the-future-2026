@@ -3,7 +3,7 @@ import { href } from '../lib/router';
 import { completion, usePortfolio } from '../lib/content';
 import { useDocumentTitle } from '../lib/hooks';
 import { ContentErrorView, Loading, StatusChip } from '../components/Chrome';
-import { ExhibitArt } from '../components/ExhibitArt';
+import { ExhibitCover } from '../components/ExhibitCover';
 import { Icon } from '../components/Icon';
 
 // Floor-plan booth positions (SVG units, 1000 × 620 hall)
@@ -98,7 +98,7 @@ export default function Exhibition() {
         </div>
 
         <aside className="floor-preview" aria-live="polite">
-          <div className="floor-preview__art"><ExhibitArt number={m.number} /></div>
+          <div className="floor-preview__art"><ExhibitCover number={m.number} kind={m.exhibit} /></div>
           <div className="row"><span className="eyebrow">Exhibit {m.number}</span><StatusChip status={m.status} /></div>
           <h2 className="floor-preview__title">{m.title}</h2>
           <p className="floor-preview__sub">{m.subtitle}</p>

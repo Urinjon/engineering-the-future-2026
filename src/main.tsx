@@ -6,6 +6,7 @@ import './styles/base.css';
 import './styles/layout.css';
 import './styles/pages.css';
 import './styles/modules.css';
+import './styles/refine.css';
 import './styles/print.css';
 
 createRoot(document.getElementById('root')!).render(

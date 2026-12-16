@@ -3,7 +3,7 @@ import { href, navigate, type Route } from '../lib/router';
 import { completion, usePortfolio } from '../lib/content';
 import { useDocumentTitle, useFullscreen, useKey, useReducedMotion } from '../lib/hooks';
 import { ContentErrorView, Loading, LogoMark, StatusChip } from '../components/Chrome';
-import { ExhibitArt } from '../components/ExhibitArt';
+import { ExhibitCover } from '../components/ExhibitCover';
 import { Icon } from '../components/Icon';
 
 const SLIDE_MS = 12000;
@@ -79,7 +79,7 @@ export default function ExpoMode({ route }: { route: Route }) {
                 <span><span className="label">Build status</span>{completion(m).done} of {completion(m).total} items complete</span>
               </div>
             </div>
-            <div className="expo__art"><ExhibitArt number={m.number} /></div>
+            <div className="expo__art"><ExhibitCover number={m.number} kind={m.exhibit} title={m.title} /></div>
           </div>
         ) : (
           <div className="expo__slide expo__slide--title">

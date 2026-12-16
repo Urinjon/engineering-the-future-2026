@@ -4,6 +4,7 @@ import { completion, type DownloadItem, type ModuleMeta, type Portfolio } from '
 import { useDocumentTitle, useFullscreen, useKey } from '../lib/hooks';
 import { Icon } from './Icon';
 import { StatusChip } from './Chrome';
+import { ExhibitCover } from './ExhibitCover';
 
 export type Generators = Record<string, () => void>;
 
@@ -118,7 +119,7 @@ export function ModuleShell({ portfolio, module: m, children, generators, heroAr
               </div>
             </dl>
           </div>
-          {heroArt && <div className="module-hero__art" aria-hidden="true">{heroArt}</div>}
+          <div className="module-hero__art" aria-hidden="true" data-custom={heroArt ? 'yes' : undefined}><ExhibitCover number={m.number} kind={m.exhibit} /></div>
         </div>
       </section>
 

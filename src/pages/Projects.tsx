@@ -2,7 +2,7 @@ import { href } from '../lib/router';
 import { completion, usePortfolio } from '../lib/content';
 import { useDocumentTitle, useReveal } from '../lib/hooks';
 import { ContentErrorView, Loading, StatusChip } from '../components/Chrome';
-import { ExhibitArt } from '../components/ExhibitArt';
+import { ExhibitCover } from '../components/ExhibitCover';
 import { Icon } from '../components/Icon';
 
 export default function Projects() {
@@ -46,7 +46,7 @@ export default function Projects() {
                     {m.checklist.map((x, i) => <span key={i} className={x.done ? 'on' : ''} />)}
                   </span>
                 </span>
-                <span className="project-row__art" aria-hidden="true"><ExhibitArt number={m.number} /></span>
+                <span className="project-row__art" aria-hidden="true"><ExhibitCover number={m.number} compact /></span>
                 <span className="project-row__go"><Icon name="arrow-right" size={22} /></span>
               </a>
             </li>
